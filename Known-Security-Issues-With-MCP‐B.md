@@ -1,5 +1,3 @@
-## Security Issues Summary for MCP-B
-
 ### 1. **Cross-Origin Data Leakage**
 - **Issue**: The browser extension can share data between different websites at the agent's discretion, bypassing the Same-Origin Policy (SOP) and CORS protections
 - **Concern**: Data from a banking app could be shared with a malicious site if both are MCP-B enabled
